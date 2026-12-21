@@ -1,5 +1,5 @@
 <a id="hybridlpt"></a>
-<h1 align="center">🌻 Plants vs. Zombies Hybrid 0.35 for iPhone</h1>
+<h1 align="center">Plants vs. Zombies Hybrid 0.35 for iPhone</h1>
 <p align="center"><strong>HybridLPT &nbsp;·&nbsp; 植物大战僵尸杂交版 0.35 &nbsp;·&nbsp; 非官方 iOS 移植版</strong></p>
 
 <p align="center">
@@ -39,7 +39,7 @@ The original game and assets belong to their respective creators. This is an ind
 
 <a id="zh-cn"></a>
 
-<h2 align="center">🌻 HybridLPT 简体中文说明</h2>
+<h2 align="center">HybridLPT 简体中文说明</h2>
 
 **植物大战僵尸杂交版 0.35 · 非官方 iPhone 移植版** · iOS 16.0 及以上 · ARM64
 
