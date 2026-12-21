@@ -5,7 +5,7 @@ permissions:
   contents: read
 jobs:
   native:
-    runs-on: macos-15
+    runs-on: macos-26
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
@@ -23,3 +23,4 @@ jobs:
           if-no-files-found: error
           compression-level: 0
           retention-days: 1
+
