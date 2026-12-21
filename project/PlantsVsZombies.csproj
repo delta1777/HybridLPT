@@ -1,0 +1,24 @@
+<Project Sdk="Godot.NET.Sdk/4.8.0">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>PlantsVsZombies</AssemblyName>
+    <OriginalIL>$(MSBuildProjectDirectory)/../PlantsVsZombies.dll</OriginalIL>
+    <DebugType>none</DebugType>
+    <ProduceReferenceAssembly>false</ProduceReferenceAssembly>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <NativeLib Condition="'$(GodotTargetPlatform)' == 'ios'">Shared</NativeLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="4.14.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging" Version="8.0.0" />
+    <PackageReference Include="ZLogger" Version="2.0.0" />
+    <PackageReference Include="ZString" Version="1.0.0" />
+  </ItemGroup>
+  <Target Name="StageGameIL" AfterTargets="CoreCompile">
+    <Copy SourceFiles="$(OriginalIL)" DestinationFiles="@(IntermediateAssembly)" />
+  </Target>
+  <Target Name="CheckGameIL" AfterTargets="Build" BeforeTargets="IlcCompile">
+    <Copy SourceFiles="$(OriginalIL)" DestinationFiles="$(TargetPath)" />
+    <Error Condition="'$(GodotTargetPlatform)' == 'ios' and '$(PublishAot)' != 'true'" Text="NativeAOT is required." />
+  </Target>
+</Project>
