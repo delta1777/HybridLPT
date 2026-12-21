@@ -20,7 +20,7 @@ xcodebuild -version
 dotnet --version
 "$G" --version
 "$G" --headless --path project --import
-"$G" --headless --path project --export-release iOS "$OUT/Hybrid.ipa"
+"$G" --headless --path project --verbose --export-release iOS "$OUT/Hybrid.ipa"
 xcodebuild -quiet -project "$OUT/Hybrid.xcodeproj" -scheme Hybrid -configuration Release \
   -destination 'generic/platform=iOS' -derivedDataPath "$OUT/Derived" \
   CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" DEVELOPMENT_TEAM="" build
@@ -34,3 +34,4 @@ test -s "$APP/Hybrid.pck"
 mkdir Payload
 ditto "$APP" Payload/Hybrid.app
 /usr/bin/zip -qry Native.zip Payload
+

@@ -19,3 +19,4 @@ project/assembly_name="PlantsVsZombies"
 [rendering]
 renderer/rendering_method="mobile"
 rendering_device/driver.ios="metal"
+textures/vram_compression/import_etc2_astc=true
