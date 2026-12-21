@@ -46,7 +46,7 @@ The original game and assets belong to their respective creators. This is an ind
 
 [下载未签名的 IPA](https://github.com/delta1777/HybridLPT/releases/latest) · [English](#hybridlpt)
 
-本移植版采用 Godot 4.8 和 .NET 10 NativeAOT，在 iPhone 上原生运行。游戏保留原有的中文界面，项目说明和发布说明提供英文与简体中文两个版本。
+本移植版采用 Godot 4.8 和 .NET 10 NativeAOT，在 iPhone 上原生运行。
 
 ## 使用
 
