@@ -29,6 +29,12 @@ When updating, back up your saves and keep the same signing identity and bundle 
 > [!NOTE]
 > The package passed checks for 62,482 animation frames and 4,249 textures. The full v3 build still needs on-device testing. Large waves may put more load on the CPU.
 
+### Disclaimer
+
+Copyright in the game assets and assemblies belongs to the original creators and the respective rights holders. **Before using this port, please confirm that you own a legitimate copy of the original game.**
+
+HybridLPT is an unofficial community port. It is independent of the original creators and rights holders. The port is provided as is, without warranty. Back up your saves before installing or updating. To the extent permitted by applicable law, the maintainers accept no liability for crashes, lost progress or other damage resulting from use of this port.
+
 ## Build files and credits
 
 > [!IMPORTANT]
@@ -38,7 +44,7 @@ When updating, back up your saves and keep the same signing identity and bundle 
 
 The [iOS build workflow](.github/workflows/ios.yml) requires a separately supplied DLL. The public files alone cannot produce a playable IPA.
 
-The original game and assets belong to their respective creators. This is an independent community port inspired by [liiilhhh02/pvz_trans](https://github.com/liiilhhh02/pvz_trans/tree/6d316b4024286f6ae443489e42eba9748d092bff/ios).
+Porting reference — [liiilhhh02/pvz_trans](https://github.com/liiilhhh02/pvz_trans/tree/6d316b4024286f6ae443489e42eba9748d092bff/ios).
 
 ---
 
@@ -62,6 +68,12 @@ The original game and assets belong to their respective creators. This is an ind
 > [!NOTE]
 > 已检查安装包中的 62,482 帧动画和 4,249 张纹理。完整的 v3 版本仍需真机验证。大量僵尸同时出现时，CPU 负载可能上升。
 
+### 免责声明
+
+游戏资源及程序集的著作权归原作者及相应权利人所有。**使用本移植版前，请确认您拥有原版游戏的正版副本。**
+
+HybridLPT 是由社区独立制作的非官方移植版，与原作者及相关权利人无隶属关系。本移植版按现状提供，不作任何保证。请在安装或更新前备份存档。在适用法律允许的范围内，维护者对使用本移植版造成的游戏崩溃、存档丢失或其他损失不承担责任。
+
 ## 构建文件与致谢
 
 > [!IMPORTANT]
@@ -71,4 +83,4 @@ The original game and assets belong to their respective creators. This is an ind
 
 [iOS 构建流程](.github/workflows/ios.yml)需要另行提供上述 DLL 文件。仅凭公开的项目文件无法生成可直接游玩的 IPA。
 
-原游戏及素材的权利归各自的创作者所有。本项目为独立的社区移植项目，移植方案参考了 [liiilhhh02/pvz_trans](https://github.com/liiilhhh02/pvz_trans/tree/6d316b4024286f6ae443489e42eba9748d092bff/ios)。
+移植方案参考了 [liiilhhh02/pvz_trans](https://github.com/liiilhhh02/pvz_trans/tree/6d316b4024286f6ae443489e42eba9748d092bff/ios)。
