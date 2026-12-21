@@ -1,10 +1,28 @@
-# HybridLPT
+<a id="hybridlpt"></a>
+<h1 align="center">🌻 Plants vs. Zombies Hybrid 0.35 for iPhone</h1>
+<p align="center"><strong>HybridLPT &nbsp;·&nbsp; 植物大战僵尸杂交版 0.35 &nbsp;·&nbsp; 非官方 iOS 移植版</strong></p>
 
-**PvZ Hybrid 0.35 for iPhone** · Unofficial port · iOS 16.0+ · ARM64
+<p align="center">
+  <img alt="Godot 4.8" src="https://img.shields.io/badge/Godot-4.8-3977ac?style=for-the-badge&amp;logo=godotengine&amp;logoColor=white">
+  <img alt="iOS 16.0 or later" src="https://img.shields.io/badge/Platform-iOS%2016.0%2B-007aff?style=for-the-badge&amp;logo=apple&amp;logoColor=white">
+  <img alt="Game language Chinese" src="https://img.shields.io/badge/Language-Chinese-29843b?style=for-the-badge">
+  <br>
+  <img alt="LocalPose v3" src="https://img.shields.io/badge/LocalPose-v3-e37016?style=for-the-badge">
+  <img alt=".NET 10 NativeAOT" src="https://img.shields.io/badge/.NET%2010-NativeAOT-7945bd?style=for-the-badge">
+  <img alt="Unsigned IPA" src="https://img.shields.io/badge/IPA-Unsigned-087f83?style=for-the-badge">
+</p>
 
-[Download the unsigned IPA](https://github.com/delta1777/HybridLPT/releases/latest) · [简体中文](#zh-cn)
+<p align="center">
+  <a href="https://github.com/delta1777/HybridLPT/releases/latest"><strong>📦 Get the IPA</strong></a> &nbsp;·&nbsp;
+  <a href="#install-with-feather">📲 Installation</a> &nbsp;·&nbsp;
+  <a href="#what-localpose-changes">🌱 Sprite fixes</a> &nbsp;·&nbsp;
+  <a href="#build-files-and-credits">🛠️ Build &amp; credits</a> &nbsp;·&nbsp;
+  <a href="#zh-cn">🇨🇳 简体中文</a>
+</p>
 
-HybridLPT runs Plants vs. Zombies Hybrid Edition on iPhone using Godot 4.8 and .NET 10 NativeAOT. The game retains its original Chinese interface. This page and the release notes are available in English and Simplified Chinese.
+---
+
+HybridLPT is an unofficial native iPhone port of Plants vs. Zombies Hybrid Edition. The game retains its original Chinese interface. This page and the release notes are available in English and Simplified Chinese.
 
 ## Install with Feather
 
@@ -20,7 +38,8 @@ Some plants appeared complete for one frame, then lost layers. For example, flow
 
 The first targeted fix worked on an iPhone 13 Pro Max. This release expands it to 988 animation nodes, including both halves of the Fire Pumpkin. It keeps 34 single-layer nodes on their original rendering path and corrects 18 out-of-range positions in the portal effect.
 
-**Testing status** — The package passed checks for 62,482 animation frames and 4,249 textures. The full v3 build still needs on-device testing. Large waves may put more load on the CPU.
+> [!NOTE]
+> The package passed checks for 62,482 animation frames and 4,249 textures. The full v3 build still needs on-device testing. Large waves may put more load on the CPU.
 
 ## Build files and credits
 
@@ -32,7 +51,7 @@ The original game and assets belong to their respective creators. This is an ind
 
 <a id="zh-cn"></a>
 
-# HybridLPT 简体中文说明
+<h2 align="center">🌻 HybridLPT 简体中文说明</h2>
 
 **植物大战僵尸杂交版 0.35 · 非官方 iPhone 移植版** · iOS 16.0 及以上 · ARM64
 
@@ -54,7 +73,8 @@ The original game and assets belong to their respective creators. This is an ind
 
 早期针对部分植物的修复已在 iPhone 13 Pro Max 上验证。本次发布将修复范围扩大至 988 个动画节点，包括火焰南瓜壳的前后两部分。另有 34 个单图层节点保留原有渲染方式。本版还修正了传送门特效中 18 处超出数值范围的位置数据。
 
-**测试情况** — 已检查安装包中的 62,482 帧动画和 4,249 张纹理。完整的 v3 版本仍需真机验证。大量僵尸同时出现时，CPU 负载可能上升。
+> [!NOTE]
+> 已检查安装包中的 62,482 帧动画和 4,249 张纹理。完整的 v3 版本仍需真机验证。大量僵尸同时出现时，CPU 负载可能上升。
 
 ## 构建文件与致谢
 
