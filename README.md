@@ -6,7 +6,6 @@
   <img alt="Godot 4.8" src="https://img.shields.io/badge/Godot-4.8-3977ac?style=for-the-badge&amp;logo=godotengine&amp;logoColor=white">
   <img alt="iOS 16.0 or later" src="https://img.shields.io/badge/Platform-iOS%2016.0%2B-007aff?style=for-the-badge&amp;logo=apple&amp;logoColor=white">
   <br>
-  <img alt="LocalPose v3" src="https://img.shields.io/badge/LocalPose-v3-e37016?style=for-the-badge">
   <img alt=".NET 10 NativeAOT" src="https://img.shields.io/badge/.NET%2010-NativeAOT-7945bd?style=for-the-badge">
   <img alt="Unsigned IPA" src="https://img.shields.io/badge/IPA-Unsigned-087f83?style=for-the-badge">
 </p>
