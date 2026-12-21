@@ -31,7 +31,12 @@ When updating, back up your saves and keep the same signing identity and bundle 
 
 ## Build files and credits
 
-The [manual workflow](.github/workflows/ios.yml) builds an unsigned iOS app on macOS. Its `Native.zip` is an intermediate build. The game resource pack and LocalPose changes were added separately for the release. The repository alone cannot reproduce the full IPA.
+> [!IMPORTANT]
+> **Copyright notice**
+>
+> For copyright reasons, the source tree and source archives exclude the original game assembly (`PlantsVsZombies.dll`) and game assets, including graphics and audio. The [IPA in Releases](https://github.com/delta1777/HybridLPT/releases/latest) contains the compiled game code and assets needed to play.
+
+The [iOS build workflow](.github/workflows/ios.yml) requires a separately supplied DLL. The public files alone cannot produce a playable IPA.
 
 The original game and assets belong to their respective creators. This is an independent community port inspired by [liiilhhh02/pvz_trans](https://github.com/liiilhhh02/pvz_trans/tree/6d316b4024286f6ae443489e42eba9748d092bff/ios).
 
@@ -59,6 +64,11 @@ The original game and assets belong to their respective creators. This is an ind
 
 ## 构建文件与致谢
 
-[手动构建流程](.github/workflows/ios.yml)在 macOS 上生成未签名的 iOS 应用。`Native.zip` 为中间产物。正式发布的 IPA 另行加入了游戏资源包和 LocalPose 修复，仅凭本仓库中的文件无法生成完整的 IPA。
+> [!IMPORTANT]
+> **版权说明**
+>
+> 出于版权原因，源码目录和源码压缩包均不包含原版游戏程序集（`PlantsVsZombies.dll`）及图像、音频等游戏资源。[发布页中的 IPA](https://github.com/delta1777/HybridLPT/releases/latest) 包含运行游戏所需的已编译代码和资源。
+
+[iOS 构建流程](.github/workflows/ios.yml)需要另行提供上述 DLL 文件。仅凭公开的项目文件无法生成可直接游玩的 IPA。
 
 原游戏及素材的权利归各自的创作者所有。本项目为独立的社区移植项目，移植方案参考了 [liiilhhh02/pvz_trans](https://github.com/liiilhhh02/pvz_trans/tree/6d316b4024286f6ae443489e42eba9748d092bff/ios)。
