@@ -5,7 +5,6 @@
 <p align="center">
   <img alt="Godot 4.8" src="https://img.shields.io/badge/Godot-4.8-3977ac?style=for-the-badge&amp;logo=godotengine&amp;logoColor=white">
   <img alt="iOS 16.0 or later" src="https://img.shields.io/badge/Platform-iOS%2016.0%2B-007aff?style=for-the-badge&amp;logo=apple&amp;logoColor=white">
-  <img alt="Game language Chinese" src="https://img.shields.io/badge/Language-Chinese-29843b?style=for-the-badge">
   <br>
   <img alt="LocalPose v3" src="https://img.shields.io/badge/LocalPose-v3-e37016?style=for-the-badge">
   <img alt=".NET 10 NativeAOT" src="https://img.shields.io/badge/.NET%2010-NativeAOT-7945bd?style=for-the-badge">
@@ -22,22 +21,15 @@
 
 ---
 
-HybridLPT is an unofficial native iPhone port of Plants vs. Zombies Hybrid Edition. The game retains its original Chinese interface. This page and the release notes are available in English and Simplified Chinese.
+HybridLPT is an unofficial native iPhone port of Plants vs. Zombies Hybrid Edition.
 
-## Install with Feather
+## Install
 
 1. Download the file ending in `.ipa` from [Releases](https://github.com/delta1777/HybridLPT/releases). The source archives contain the build project.
-2. Import the IPA into Feather and select a valid signing certificate and provisioning profile for your device.
+2. Import the IPA into your signer
 3. Sign the app and its embedded `PlantsVsZombies.framework`, then install it.
 
-When updating, back up your saves and keep the same signing identity and bundle ID. The unsigned build uses `org.local.hybrid035`.
-
-## What LocalPose changes
-
-Some plants appeared complete for one frame, then lost layers. For example, flower pots lost their bases and some plants fired projectiles while invisible. LocalPose draws affected animations individually and calculates their poses on the CPU.
-
-The first targeted fix worked on an iPhone 13 Pro Max. This release expands it to 988 animation nodes, including both halves of the Fire Pumpkin. It keeps 34 single-layer nodes on their original rendering path and corrects 18 out-of-range positions in the portal effect.
-
+When updating, back up your saves and keep the same signing identity and bundle ID.
 > [!NOTE]
 > The package passed checks for 62,482 animation frames and 4,249 textures. The full v3 build still needs on-device testing. Large waves may put more load on the CPU.
 
@@ -59,20 +51,13 @@ The original game and assets belong to their respective creators. This is an ind
 
 本移植版采用 Godot 4.8 和 .NET 10 NativeAOT，在 iPhone 上原生运行。游戏保留原有的中文界面，项目说明和发布说明提供英文与简体中文两个版本。
 
-## 使用 Feather 安装
+## 使用
 
 1. 在[发布页面](https://github.com/delta1777/HybridLPT/releases)下载扩展名为 `.ipa` 的文件。源码压缩包中只有构建工程。
-2. 将 IPA 导入 Feather，选择适用于当前设备的有效签名证书和描述文件。
+2. 将 IPA 导入 Signer，选择适用于当前设备的有效签名证书和描述文件。
 3. 为应用及其内嵌的 `PlantsVsZombies.framework` 签名，然后安装。
 
-更新前请备份存档，并沿用相同的签名身份和应用标识符。未签名版本的默认标识符为 `org.local.hybrid035`。
-
-## LocalPose 渲染修复
-
-部分植物在放置时仅第一帧显示完整，随后会丢失图层。例如，花盆底部消失，部分植物虽然可以发射子弹，但本体不可见。LocalPose 将相关动画单独绘制，并在 CPU 上计算动画姿态。
-
-早期针对部分植物的修复已在 iPhone 13 Pro Max 上验证。本次发布将修复范围扩大至 988 个动画节点，包括火焰南瓜壳的前后两部分。另有 34 个单图层节点保留原有渲染方式。本版还修正了传送门特效中 18 处超出数值范围的位置数据。
-
+更新前请备份存档，并沿用相同的签名身份和应用标识符。
 > [!NOTE]
 > 已检查安装包中的 62,482 帧动画和 4,249 张纹理。完整的 v3 版本仍需真机验证。大量僵尸同时出现时，CPU 负载可能上升。
 
