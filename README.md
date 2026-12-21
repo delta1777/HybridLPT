@@ -23,7 +23,7 @@ HybridLPT is an unofficial native iPhone port of Plants vs. Zombies Hybrid Editi
 ## Install
 
 1. Download the file ending in `.ipa` from [Releases](https://github.com/delta1777/HybridLPT/releases). The source archives contain the build project.
-2. Import the IPA into your signer
+2. Import the IPA into your ipa signer
 3. Sign the app and its embedded `PlantsVsZombies.framework`, then install it.
 
 When updating, back up your saves and keep the same signing identity and bundle ID.
@@ -51,7 +51,7 @@ The original game and assets belong to their respective creators. This is an ind
 ## 使用
 
 1. 在[发布页面](https://github.com/delta1777/HybridLPT/releases)下载扩展名为 `.ipa` 的文件。源码压缩包中只有构建工程。
-2. 将 IPA 导入 Signer，选择适用于当前设备的有效签名证书和描述文件。
+2. 将 IPA 导入 ipa signer
 3. 为应用及其内嵌的 `PlantsVsZombies.framework` 签名，然后安装。
 
 更新前请备份存档，并沿用相同的签名身份和应用标识符。
