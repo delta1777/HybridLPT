@@ -10,8 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/delta1777/HybridLPT/releases/latest"><strong>📦 Get the IPA</strong></a> &nbsp;·&nbsp;
-  <a href="#install-with-feather">📲 Installation</a> &nbsp;·&nbsp;
-  <a href="#what-localpose-changes">🌱 Sprite fixes</a> &nbsp;·&nbsp;
+  <a href="#install">📲 Installation</a> &nbsp;·&nbsp;
   <a href="#build-files-and-credits">🛠️ Build &amp; credits</a> &nbsp;·&nbsp;
   <a href="#zh-cn">🇨🇳 简体中文</a>
 </p>
